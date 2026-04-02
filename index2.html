@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RideNow</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: #111;
+  color: #fff;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  background: url('https://images.unsplash.com/photo-1519003722824-194d4455a60c') center/cover no-repeat;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 320px;
+}
+
+.hero-box h2 {
+  margin-bottom: 20px;
+}
+
+.hero-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.hero-box button {
+  width: 100%;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Services */
+.services {
+  padding: 50px;
+  text-align: center;
+}
+
+.service-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  width: 200px;
+  border-radius: 10px;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+  <div><strong>RideNow</strong></div>
+  <div>
+    <a href="#">Home</a>
+    <a href="#">Ride</a>
+    <a href="#">Drive</a>
+    <a href="#">Support</a>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-box">
+    <h2>Book a Ride</h2>
+    <input type="text" placeholder="Pickup location">
+    <input type="text" placeholder="Destination">
+    <button>Request Ride</button>
+  </div>
+</div>
+
+<div class="services">
+  <h2>Our Services</h2>
+  <div class="service-cards">
+    <div class="card">
+      <h3>Economy</h3>
+      <p>Affordable everyday rides</p>
+    </div>
+    <div class="card">
+      <h3>Premium</h3>
+      <p>Luxury and comfort</p>
+    </div>
+    <div class="card">
+      <h3>Bike</h3>
+      <p>Fast and cheap rides</p>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <p>© 2026 RideNow. All rights reserved.</p>
+</div>
+
+</body>
+</html>
